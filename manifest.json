@@ -1,8 +1,8 @@
 {
-  "version": "0.2.12.1",
-  "notes": "1.新增战列一系舰种技能（带主动技能）\n2.新增增减益图标",
+  "version": "0.3.0",
+  "notes": "舰种技能完善（只剩巡洋二系）",
   "zip": "https://github.com/Any-character/huanjian-release/releases/latest/download/HuanJian-update.zip",
-  "sha256": "5622088f68c49bec6bbb2990f1c4a50c8bd9c3de6ba58bc15ecc67f4e056b33c",
-  "publishedAt": "2026-11-15 16:51",
-  "zip_cdn": "https://cdn.jsdelivr.net/gh/Any-character/huanjian-release@main/releases/HuanJian-update-v0.2.12.1.zip"
+  "sha256": "9f25a031108ad06e6a5823dfc1ecf9b3149e0acf635c7f04edc70af1a83f9c40",
+  "publishedAt": "2026-11-22 17:30",
+  "zip_cdn": "https://cdn.jsdelivr.net/gh/Any-character/huanjian-release@main/releases/HuanJian-update-v0.3.0.zip"
 }
